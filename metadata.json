@@ -1,0 +1,8 @@
+{
+  "name": "ImaginePro - AI Image Generator",
+  "description": "Generate and edit high-quality 1K, 2K, and 4K images with the latest Gemini image models: Nano Banana Lite, Nano Banana 3, and Nano Banana Pro.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
